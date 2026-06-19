@@ -1,0 +1,2 @@
+# adad-inf-money
+script
